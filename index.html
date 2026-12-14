@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Passar de Fase</title>
+</head>
+<body>
+
+    <h1>Jogo Simples</h1>
+    <div id="resultado"></div>
+
+    <script>
+        // Pontos que o jogador fez
+        const pontos = 2;
+
+        // Precisa de 10 ou mais pontos para passar
+        const passouDeFase = pontos >= 10;
+
+        // Mostra o resultado na tela (true ou false)
+        document.getElementById("resultado").innerHTML = 
+            "Pontuação: " + pontos + "<br>Passou de fase? " + passouDeFase;
+    </script>
+
+</body>
+</html>
